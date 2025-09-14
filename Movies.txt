@@ -1,0 +1,60 @@
+Title: Get Out
+Genre: Horror
+Director Name: Jordan Peele
+Studio: Universal Pictures
+Year: 2017
+
+Title: Inception
+Genre: Action
+Director Name: Christopher Nolan
+Studio: Warner Bros
+Year: 2010
+
+Title: Toy Story
+Genre: Animation
+Director Name: John Lasseter
+Studio: Pixar
+Year: 1995
+
+Title: The Godfather
+Genre: Drama
+Director Name: Francis Ford Coppola
+Studio: Paramount Pictures
+Year: 1972
+
+Title: Jaws
+Genre: Thriller
+Director Name: Steven Spielberg
+Studio: Universal Pictures
+Year: 1975
+
+Title: The Dark Knight
+Genre: Action
+Director Name: Christopher Nolan
+Studio: Warner Bros
+Year: 2008
+
+Title: Frozen
+Genre: Animation
+Director Name: Chris Buck
+Director Name: Jennifer Lee
+Studio: Disney
+Year: 2013
+
+Title: The Shawshank Redemption
+Genre: Drama
+Director Name: Frank Darabont
+Studio: Columbia Pictures
+Year: 1994
+
+Title: Scream
+Genre: Horror
+Director Name: Wes Craven
+Studio: Dimension Films
+Year: 1996
+
+Title: Interstellar
+Genre: Science Fiction
+Director Name: Christopher Nolan
+Studio: Warner Bros
+Year: 2014
